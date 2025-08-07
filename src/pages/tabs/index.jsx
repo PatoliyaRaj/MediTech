@@ -7,12 +7,12 @@ import { Tabs, TabsList, TabsTrigger, TabsContent } from "../../components/ui2/T
 
 function DemoTabs() {
   return (
-    <div className="w-full p-6  bg-gray-50 dark:bg-gray-900 rounded-lg shadow-lg">
+    <div className="w-full  bg-gray-50 dark:bg-gray-900 rounded-lg shadow-lg">
 
       <Tabs defaultTab={0}>
         {({ active, setActive }) => (
           <>
-            <TabsList>
+            <TabsList className="px-4 py-2 ">
               <TabsTrigger index={0} active={active} setActive={setActive} label="Certificate"/> 
               <TabsTrigger index={1} active={active} setActive={setActive} label="Events" />
               <TabsTrigger index={2} active={active} setActive={setActive} label="Contact" />

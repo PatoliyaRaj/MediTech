@@ -33,8 +33,8 @@ export function Tabs({ defaultTab = 0, children }) {
   return children({ active, setActive });
 }
 
-export function TabsList({ children }) {
-  return <div className="flex space-x-4 border-b border-gray-300">{children}</div>;
+export function TabsList({ children , className = ""}) {
+  return <div className={`flex space-x-4 border-b border-gray-300 ${className}`}>{children}</div>;
 }
 
 export function TabsTrigger({ index, active, setActive, label }) {

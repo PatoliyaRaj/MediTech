@@ -6,6 +6,7 @@ import {
   VideoIcon,
   Trophy,
   LucideHelpCircle,
+  CalendarDays
 } from "lucide-react";
 
 export function getMenuList(pathname) {
@@ -60,6 +61,13 @@ export function getMenuList(pathname) {
           label: "Live Class",
           active: pathname.includes("/Liveclass"),
           icon: VideoIcon,
+          submenus: [],
+        },
+        {
+          to: "/Mycalender",
+          label: "My Calender",
+          active: pathname.includes("/Mycalender"),
+          icon: CalendarDays,
           submenus: [],
         },
         {

@@ -30,7 +30,7 @@ const Introduction = () => {
   return (
     <section
       ref={introRef}
-      className="bg-gradient-to-r from-blue-500 rounded-xl to-purple-600 dark:from-blue-800 dark:to-purple-900 py-16 text-white relative overflow-hidden"
+        className="bg-gradient-to-r from-blue-500  to-purple-600 dark:from-blue-800 dark:to-purple-900 py-16 text-white relative overflow-hidden"
     >
       <div className="absolute top-0 right-0 w-96 h-96 bg-white/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
       <div className="absolute bottom-0 left-0 w-96 h-96 bg-white/5 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2"></div>

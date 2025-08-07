@@ -8,6 +8,7 @@ export const certificatesData = [
     level: "Intermediate",
     image: "https://images.unsplash.com/photo-1579684385127-1ef15d508118?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
     color: "blue",
+    category: "course",
   },
   {
     id: 2,
@@ -17,6 +18,7 @@ export const certificatesData = [
     level: "Advanced",
     image: "https://images.unsplash.com/photo-1576671081837-49b1a1a93f9f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
     color: "purple",
+    category: "course",
   },
   {
     id: 3,
@@ -26,6 +28,7 @@ export const certificatesData = [
     level: "Intermediate",
     image: "https://images.unsplash.com/photo-1516549655169-df83a0774514?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
     color: "green",
+    category: "other",
   },
   {
     id: 4,
@@ -35,6 +38,7 @@ export const certificatesData = [
     level: "Advanced",
     image: "https://images.unsplash.com/photo-1587746746438-c8140c4dc841?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
     color: "yellow",
+    category: "course",
   },
   {
     id: 5,
@@ -44,6 +48,7 @@ export const certificatesData = [
     level: "Intermediate",
     image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
     color: "blue",
+    category: "other",
   },
   {
     id: 6,
@@ -53,6 +58,7 @@ export const certificatesData = [
     level: "Advanced",
     image: "https://images.unsplash.com/photo-1584515933487-779824d29309?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
     color: "green",
+    category: "course",
   },
   {
     id: 7,
@@ -62,6 +68,7 @@ export const certificatesData = [
     level: "Intermediate",
     image: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
     color: "purple",
+    category: "other",
   },
   {
     id: 8,
@@ -71,5 +78,6 @@ export const certificatesData = [
     level: "Advanced",
     image: "https://images.unsplash.com/photo-1587854692152-cbe660dbde88?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80",
     color: "yellow",
+    category: "course",
   }
 ];

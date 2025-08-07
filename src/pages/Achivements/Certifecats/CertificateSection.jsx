@@ -134,22 +134,36 @@ const CertificateSection = () => {
             </p>
           </div>
 
-          {/* Certificates Grid */}
-          <div
-            ref={cardsRef}
-            className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2  gap-4 sm:gap-6 md:gap-8"
-          >
-            {certificatesData.map((cert) => (
-              <div key={cert.id} className="certificate-card">
-                <CertificateCard
-                  certificate={cert}
-                  onPreview={handlePreview}
-                  onDownload={handleDownload}
-                  onShare={handleShare}
-                />
+          {/* Category-wise Scrollable Flex Sections */}
+          {(() => {
+            // Group certificates by category
+            const grouped = certificatesData.reduce((acc, cert) => {
+              acc[cert.category] = acc[cert.category] || [];
+              acc[cert.category].push(cert);
+              return acc;
+            }, {});
+            return Object.entries(grouped).map(([category, certs]) => (
+              <div key={category} className="mb-10">
+                <h3 className="text-lg sm:text-xl font-semibold text-blue-700 dark:text-blue-300 mb-3 capitalize pl-2 tracking-tight">{category} Certificates</h3>
+                <div
+                  ref={cardsRef}
+                  className="flex gap-4 sm:gap-6 md:gap-8 overflow-x-auto pb-2 pt-1 px-1 scrollbar-thin scrollbar-thumb-blue-500 scrollbar-track-blue-100 dark:scrollbar-thumb-blue-400 dark:scrollbar-track-blue-900 rounded-lg hover:scrollbar-thumb-blue-700 transition-all duration-300"
+                  style={{ WebkitOverflowScrolling: 'touch' }}
+                >
+                  {certs.map((cert) => (
+                    <div key={cert.id} className="certificate-card min-w-[220px] max-w-xs sm:min-w-[300px] sm:max-w-sm md:min-w-[340px] md:max-w-md flex-shrink-0">
+                      <CertificateCard
+                        certificate={cert}
+                        onPreview={handlePreview}
+                        onDownload={handleDownload}
+                        onShare={handleShare}
+                      />
+                    </div>
+                  ))}
+                </div>
               </div>
-            ))}
-          </div>
+            ));
+          })()}
         </div>
       </section>
 
@@ -164,3 +178,5 @@ const CertificateSection = () => {
 };
 
 export default CertificateSection;
+
+
